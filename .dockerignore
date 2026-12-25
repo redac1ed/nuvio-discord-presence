@@ -1,0 +1,9 @@
+.env
+.env.*
+tokens.json
+trakt-tokens.json
+.git
+.gitignore
+README.md
+*.log
+node_modules

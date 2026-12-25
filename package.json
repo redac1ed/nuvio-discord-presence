@@ -1,0 +1,16 @@
+{
+  "name": "nuvio-trakt-rpc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless Trakt -> Discord Rich Presence bridge using OAuth2 PKCE + Gateway (Metrolist-style, zero dependencies)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "auth": "node index.mjs --auth",
+    "trakt-auth": "node index.mjs --trakt-auth",
+    "test-rpc": "node index.mjs --test"
+  }
+}
