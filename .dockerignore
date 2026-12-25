@@ -5,5 +5,7 @@ trakt-tokens.json
 .git
 .gitignore
 README.md
+assets
+docs
 *.log
 node_modules
